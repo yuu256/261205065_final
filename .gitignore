@@ -1,0 +1,24 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Local runtime data (SQLite DB, logs, caches)
+/.data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Environment / local secrets
+.env
+.env.local
+
+# Editor / OS temporary files
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
